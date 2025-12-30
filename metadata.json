@@ -1,0 +1,5 @@
+{
+  "name": "AI Web Browser",
+  "description": "A browser that uses AI to generate entire websites based on a URL. Navigate the web as imagined by Gemini.",
+  "requestFramePermissions": []
+}
